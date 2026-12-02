@@ -79,7 +79,7 @@
 !!! info "When EA Drops Occur"
     EA Drops occur **between the Census date and the last day to drop with a "W"**.
     
-    For faculty requesting **late EA drops**: email them that the deadline has passed, inform them we cannot accept or backdate such drops, and remind them that per the catalog, dropping is ultimately the student's responsibility. Faculty must get **written Division Dean permission** before requesting a late EA or Drop.
+    For faculty requesting **late EA drops**: email them that the deadline has passed, inform them we cannot accept or backdate such drops, and remind them that per the catalog, dropping is ultimately the student's responsibility. Faculty must get **written Division Dean permission via email** before requesting a late EA or Drop.
 
 **RGN:** Enter **Student ID** and detail into the course.
 
@@ -219,7 +219,7 @@ Click **Save All**. (Drop corequisite/higher-level course with `PD` if applicabl
     Instructors **cannot** request F, D, or NP to W grade changes. The student must submit an **EW** or **A&G request**.
 
 !!! warning "EA Drops After W Deadline"
-    Instructors requesting an EA drop after the withdrawal deadline need a **Division Dean's signature** before processing.
+    Instructors requesting an EA drop after the withdrawal deadline need a **Division Dean's signature** via email before processing.
 
 !!! warning "Grade Changes One Year After the End of the Section"
     Instructors requesting a grade change one year after the end of section have their requests forwarded to the **VP of Academic Affairs** for approval before being routed to Admissions & Records to process.
