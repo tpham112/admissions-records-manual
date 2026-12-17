@@ -42,6 +42,9 @@ The following internal record lists states where SAC has an authorization, exemp
 - New Jersey and Oklahoma status is limited to situations with no physical presence requirement
 - For students from states not listed above, or if the status or requirements are unclear, refer to your supervisor for an eligibility determination
 
+!!! note "Out-of-State Flag for an In-Person California Class"
+    For Biddle students who are flagged as out of state based on residence, but who are enrolling in a class that is in-person and held in California, the student should be allowed to proceed with enrollment. Distance Education has advised that the out-of-state authorization restriction should not block enrollment in an in-person California class.
+
 ## Resources
 
 For more information about SARA, see the official policy information sheet:
