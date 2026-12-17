@@ -1,5 +1,9 @@
 # Special Admit
 
+## Application and Status Requirements
+
+Special admit students only need to submit **one admissions application** and are no longer deactivated until they must switch to regular status.
+
 ## Enrollment Fee Waiver for Special Admit Students
 
 - Regular Special Admit part-time students enrolled in fewer than 12 units during the semester will have their Enrollment Fee waived.
