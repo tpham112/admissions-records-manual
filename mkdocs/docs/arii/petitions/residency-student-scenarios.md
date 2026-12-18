@@ -48,6 +48,14 @@ STPE → correct semester → Overload Petition Status → `NONRE` Non-Resident 
 - Filed taxes outside CA for a recent year → must provide evidence they filed in CA.
 - Put wrong country → fix it and make notes in ASPR.
 
+### CCCStart F-1 Flagged in Error
+
+If a CCCStart application flags a student as F-1 and the student says they are not an F-1 student:
+
+1. Have the student submit a **California Residency Reclassification Form** and review it for residency eligibility.
+2. Verify with the **International Students Office** that the student is not an international student.
+3. Once the form and eligibility have been verified and the International Students Office has confirmed the student's status, update the student's residency status using the [processing guide](residency.md).
+
 ### Two Years Care and Control Proof Flag
 
 **If the student has no other residency flags**
