@@ -143,7 +143,7 @@
         | **Scores** | Input the passing score (3–5) |
         | **CSU** | Enter codes |
         | **IGETC** | Enter codes |
-        | **AA** | **Do not** enter anything for AA |
+        | **AA** | Enter CalGETC codes |
 
         ![Check Student Enrollment](../../images/ap-scores-4.png)
 
