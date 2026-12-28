@@ -150,6 +150,17 @@ Production Sites:
 
 ---
 
+## Last Day to Drop w/ W Calculations
+
+- Fall
+    - End of 12th week
+    - Sunday
+- Spring
+    - End of 13th week (because of Spring Break)
+    - Sunday
+
+---
+
 ## Long Term Sections
 
 For long-term course sections that span across two fiscal years (crossing the July 1st boundary), use the term associated with the class end date.
