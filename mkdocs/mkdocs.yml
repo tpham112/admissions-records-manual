@@ -140,15 +140,15 @@ nav:
     - Transcripts:
       - Start Here: ariii/transcripts/transcript-overview.md
       - Transfer Units:
-        - Initial Checks: ariii/transcripts/transcript-evaluation-transfer-units.md
-        - Courses to Ignore: ariii/transcripts/transcript-transfer-unit-course-review.md
-        - Scenarios & Verification: ariii/transcripts/transcript-transfer-unit-scenarios.md
-        - Calculating Transfer Units: ariii/transcripts/transcript-transfer-unit-calculation.md
-        - Total Transfer Unit Processing: ariii/transcripts/transcript-transfer-unit-processing.md
+        - Initial Checks: ariii/transcripts/transfer-units/transcript-evaluation-transfer-units.md
+        - Courses to Ignore: ariii/transcripts/transfer-units/transcript-transfer-unit-course-review.md
+        - Scenarios & Verification: ariii/transcripts/transfer-units/transcript-transfer-unit-scenarios.md
+        - Calculating Transfer Units: ariii/transcripts/transfer-units/transcript-transfer-unit-calculation.md
+        - Total Transfer Unit Processing: ariii/transcripts/transfer-units/transcript-transfer-unit-processing.md
       - Course-by-Course & GE:
-        - Evaluation (Pending): ariii/transcripts/transcript-evaluation-course-by-course.md
-        - Entry (Pending): ariii/transcripts/transcript-entry-course-by-course.md
-        - Pseudo and GE Processing: ariii/transcripts/transcript-pseudo-ge-processing.md
+        - Evaluation (Pending): ariii/transcripts/course-by-course-ge/transcript-evaluation-course-by-course.md
+        - Entry (Pending): ariii/transcripts/course-by-course-ge/transcript-entry-course-by-course.md
+        - Pseudo and GE Processing: ariii/transcripts/course-by-course-ge/transcript-pseudo-ge-processing.md
       - FAQ: ariii/transcripts/transcript-faq.md
       - Resources: ariii/transcripts/transcript-evaluation-resources.md
   - AR Tech Procedures:

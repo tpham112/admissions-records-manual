@@ -1,6 +1,6 @@
 # Determining Which Courses To Ignore
 
-[← Initial checks](transcript-evaluation-transfer-units.md) · [Transcript overview](transcript-overview.md)
+[← Initial checks](transcript-evaluation-transfer-units.md) · [Transcript overview](../transcript-overview.md)
 
 ## Non-Degree Applicable Courses
 
@@ -10,19 +10,19 @@ The degree applicability of courses from the institution should be verified to a
 
 1. From the Course Finder 2 page, click on applicable academic year of the catalog you want to review.
 
-    ![Screenshot of Course Finder 2 Page](../../images/transcript-evaluation-10.png)
+    ![Screenshot of Course Finder 2 Page](../../../images/transcript-evaluation-10.png)
 
 2. Click Select to view the catalog.
 
-    ![Screenshot of Selected Catalog](../../images/transcript-evaluation-11.png)
+    ![Screenshot of Selected Catalog](../../../images/transcript-evaluation-11.png)
 
 3. Navigate through the catalog to the course descriptions.
 
-    ![Screenshot of Course Descriptions](../../images/transcript-evaluation-12.png)
+    ![Screenshot of Course Descriptions](../../../images/transcript-evaluation-12.png)
 
 4. Compare between course descriptions to see what counts as degree applicable or not. This will require your judgment call based on the information provided in the catalog.
 
-    ![Screenshot of Non-Degree Applicable Courses](../../images/transcript-evaluation-13.png)
+    ![Screenshot of Non-Degree Applicable Courses](../../../images/transcript-evaluation-13.png)
 
     !!! tip "Tip"
         Search for classic non-degree applicable courses like pre-algebra, English as a Second Language (ESL), etc. to quickly identify courses that may not count towards degree requirements and then compare with the courses you are checking from the student's transcript.
@@ -42,11 +42,11 @@ The evaluation of in progress courses from the institution should be verified to
 
 1. Click on the institution's transcript key.
 
-    ![Screenshot of Transcript Key](../../images/transcript-evaluation-9.png)
+    ![Screenshot of Transcript Key](../../../images/transcript-evaluation-9.png)
 
 2. Review the transcript key to identify how each school indicates in progress courses.
 
-    ![Screenshot of Transcript Key Highlighting In Progress Courses](../../images/transcript-evaluation-15.png)
+    ![Screenshot of Transcript Key Highlighting In Progress Courses](../../../images/transcript-evaluation-15.png)
 
 3. Line out any in progress courses on the student's transcript that are not eligible for credit based on the catalog review.
 
@@ -60,11 +60,11 @@ The evaluation of repeated courses from the institution should be verified to ac
 
 1. Click on the institution's transcript key.
 
-    ![Screenshot of Transcript Key](../../images/transcript-evaluation-9.png)
+    ![Screenshot of Transcript Key](../../../images/transcript-evaluation-9.png)
 
 2. Review the transcript key to identify how each school indicates repeated courses.
 
-    ![Screenshot of Transcript Key Highlighting Repeated Courses](../../images/transcript-evaluation-14.png)
+    ![Screenshot of Transcript Key Highlighting Repeated Courses](../../../images/transcript-evaluation-14.png)
 
 3. Line out any repeated courses on the student's transcript that are not eligible for credit based on the catalog review.
 

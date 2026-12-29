@@ -1,6 +1,6 @@
 # Pseudo and GE Processing
 
-[← Transcript overview](transcript-overview.md) · [Transcript resources](transcript-evaluation-resources.md)
+[← Transcript overview](../transcript-overview.md) · [Transcript resources](../transcript-evaluation-resources.md)
 
 ## Pseudo (Prerequisite) Processing
 
@@ -103,4 +103,4 @@ Same steps as Pseudo Processing above, then detail into **EQUIV** and delete ent
 - **Course auto-populates with wrong units:** Change the units in the second step of EXTS.
 - **Building a Freshman Composition or Intermediate Algebra course:** Use Pseudo Courses (TEEV) — `ENGLP-101` or `MATHP-080`.
 
-[Transcript overview](transcript-overview.md) · [Transcript resources](transcript-evaluation-resources.md)
+[Transcript overview](../transcript-overview.md) · [Transcript resources](../transcript-evaluation-resources.md)

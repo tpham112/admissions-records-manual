@@ -1,6 +1,6 @@
 # Calculating Transfer Units
 
-[← Transfer unit scenarios and verification](transcript-transfer-unit-scenarios.md) · [Transcript overview](transcript-overview.md)
+[← Transfer unit scenarios and verification](transcript-transfer-unit-scenarios.md) · [Transcript overview](../transcript-overview.md)
 
 1. Sum all the units for courses that are eligible for transfer credit.
     - You can find a cheat sheet [here](https://rsccd.sharepoint.com/:x:/s/Admissions2/IQAJYeNdOTO3TpPQ44pOwSBGAb04PCdcgoNhhND5AlGWmdE?e=hGWJLa).

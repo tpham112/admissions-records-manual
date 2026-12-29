@@ -1,6 +1,6 @@
 # Transfer Unit Scenarios & Verification
 
-[← Courses to ignore](transcript-transfer-unit-course-review.md) · [Transcript overview](transcript-overview.md)
+[← Courses to ignore](transcript-transfer-unit-course-review.md) · [Transcript overview](../transcript-overview.md)
 
 ## Evaluating External Courses That Match Local Courses
 

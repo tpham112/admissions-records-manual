@@ -100,8 +100,8 @@ The following table indicates which transcript grades are accepted for course eq
 
 ## Processing Guides
 
-- [Total Transfer Unit Processing](transcript-transfer-unit-processing.md): SCAN, IASU, EXTS, and STAC.
-- [Pseudo and GE Processing](transcript-pseudo-ge-processing.md): prerequisite processing, GE evaluation, PSPR, and course coding.
-- [Transfer Unit Scenarios & Verification](transcript-transfer-unit-scenarios.md): local and external course scenarios, STAC renewal, and final checks.
+- [Total Transfer Unit Processing](transfer-units/transcript-transfer-unit-processing.md): SCAN, IASU, EXTS, and STAC.
+- [Pseudo and GE Processing](course-by-course-ge/transcript-pseudo-ge-processing.md): prerequisite processing, GE evaluation, PSPR, and course coding.
+- [Transfer Unit Scenarios & Verification](transfer-units/transcript-transfer-unit-scenarios.md): local and external course scenarios, STAC renewal, and final checks.
 
 [← Transcript overview](transcript-overview.md)
