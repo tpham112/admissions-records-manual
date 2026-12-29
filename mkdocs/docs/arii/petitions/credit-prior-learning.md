@@ -1,10 +1,10 @@
 # Credit for Prior Learning
 
 !!! note "Credit By Exam Requirements"
-    Students must be enrolled in classes at the time of submission. *We can honor older CBE requests if the student was enrolled at the time of submission. Time of submission would be the CPL Docs Verified date.*
+    Students no longer need to be enrolled in the course at the time of submission per [AR 4235](../../documents/AR%204235.pdf) as of October 5, 2026. Students do, however, need to have submitted a college credit application to Santa Ana College or Santiago Canyon College before we can process their credit for prior learning.
 
 ## Additional Resources
-- [AR 4235 Credit for Prior Learning](https://rsccd.edu/BOT/AR%204235.pdf)
+- [AR 4235 Credit for Prior Learning](../../documents/AR%204235.pdf)
 
 ## MAP
 
